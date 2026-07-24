@@ -2,6 +2,8 @@
 // @name         Amazon ODM-Estilo Total+Píldora en Vivo+Iconos Copiar
 // @namespace    http://tampermonkey.net/
 // @version      18.0
+// @updateURL    https://github.com/mojohnan/Amazon-odm-dise-o-/raw/refs/heads/main/Amazon%20ODM-Estilo%20Total+P%C3%ADldora%20en%20Vivo+Iconos%20Copiar-18.0.user.js
+// @downloadURL  https://github.com/mojohnan/Amazon-odm-dise-o-/raw/refs/heads/main/Amazon%20ODM-Estilo%20Total+P%C3%ADldora%20en%20Vivo+Iconos%20Copiar-18.0.user.js
 // @description  Estilos visuales, botones de copiar en rutas/seals y panel de píldora en vivo unificados.
 // @author       John (Mojohnan)
 // @match        https://trans-logistics-eu.amazon.com/*
